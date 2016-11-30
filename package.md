@@ -1,0 +1,1 @@
+Ne peut être appelé que dans les moustaches de sa fonction.
