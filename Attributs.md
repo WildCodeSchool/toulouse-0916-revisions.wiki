@@ -1,0 +1,1 @@
+un attribut est une variable attribuée à une classe ou un objet.
