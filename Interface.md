@@ -1,0 +1,1 @@
+l’interface c’est ensemble des éléments (méthode, attribut et constructeur) qui caractérise une classe et qui constituent les contraintes de celle ci.
