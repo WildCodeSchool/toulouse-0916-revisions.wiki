@@ -1,0 +1,1 @@
+Ces modèles de conception tentent de composer des classes pour bâtir de nouvelles structures. Ces structures servent avant tout à ne pas gérer différemment des groupes d'objets et des objets uniques. On obtient donc une structure plus large mais toujours facilement manipulable.
