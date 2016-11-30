@@ -1,0 +1,1 @@
+Peut être appelée dans toutes les autres fonctions.
