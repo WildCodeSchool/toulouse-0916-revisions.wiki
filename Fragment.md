@@ -1,0 +1,1 @@
+Les fragments permettent de scinder vos activités en composants encapsulés et réutilisables qui possèdent leur propre cycle de vie et leur propre interface graphique. Cela permet de mettre en place des I.H.M. ( interaction homme machine ) évoluées qui s'adaptent aux différents écrans et à leur orientation.
