@@ -1,0 +1,1 @@
+l’héritage c’est la création d’une classe dite fille, disposant des attributs, méthodes et constructeur de sa classe parente ( création dans la classe Animal d’une classe fille Mammifère ). Pour l’héritage, il faut souvent que la classe mère soit abstraite, dans ce cas de figure Animal a proprement parler n’existe pas mais Chien oui.
