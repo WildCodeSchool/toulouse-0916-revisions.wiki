@@ -1,0 +1,1 @@
+Sert à définir une méthode de classe. pour être plus claire, une méthode est static lorsqu'elle agit dur la classe et en fait partis.
