@@ -1,0 +1,1 @@
+Une variable, comme son nom l’indique est une valeur  que l’on peut faire varier. par exemple un age, age est une variable, on peut lui attribuer 0 ou 10 ou ce que l’on veut en respectant son type ( cf Type ).
