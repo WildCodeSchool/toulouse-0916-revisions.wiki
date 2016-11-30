@@ -1,0 +1,1 @@
+Fait partis de l’héritage, c’est pour caractériser une classe fille utilisant les mêmes méthodes que l’on peut redéfinir à nouveau. ( s’adapte ).
