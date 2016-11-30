@@ -1,0 +1,1 @@
+On le définit une fois, et on ne pourra plus le redéfinir ou le changer dans les méthodes fille. Si l'on veut par exemple que la Classe Animal possède une durée de vie on mettra l'attribut durée de vie en final car ce sera un critère valable pour tous les animaux
