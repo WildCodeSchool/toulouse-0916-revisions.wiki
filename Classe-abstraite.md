@@ -1,0 +1,1 @@
+C’est une classe qu’on ne peut pas instancier, on ne peut que s’en servir pour l’héritage.
