@@ -1,1 +1,1 @@
-Ne peut être appelé que dans cette fonction.
+[portée](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/port%C3%A9e) d'une fonction ne pouvant être appelé que dans cette fonction.
