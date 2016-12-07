@@ -1,9 +1,9 @@
-on se sert d’un constructeur lors d’une instanciation de la classe afin d’initialiser ses attributs. Lorsque notre classe est créer nous avons des attributs «vides »
-Par exemple Animal va avoir nom et age en attribut mais ne seront pas défini. Lorsqu’on créer l’objet Chien, le constructeur va nous permettre de pouvoir initialiser ces variables.
+Le constructeur est une méthode qui ne renvoie rien. il porte le nom de la classe. il permet d'initialiser les attribut de la classe et de pouvoir les utiliser à travers toutes les autres méthodes de la classe.
+Par exemple dans la classe Mammifère, tous mammifère à un âge et un nom. Notre constructeur mammifère va donc initialiser ces variables.
 
 	exemple:
 
-		public chien{
+		public mammifère(){
 			age = 0;
 			name = Norbert;
 		}
