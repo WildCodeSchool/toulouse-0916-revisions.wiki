@@ -1,6 +1,6 @@
-on dit Extend lorsque la classe étend une autre class, c’est un mot clé.
+on dit Extend lorsque la [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) étend une autre [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe), c’est un mot clé.
 
 	exemple:
 
-		public Chien Extends Animal{
+		public class Chien Extends Animal{
 		}
