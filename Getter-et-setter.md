@@ -6,10 +6,10 @@ après avoir défini les [attributs](https://github.com/WildCodeSchool/toulouse-
 
 	exemple: 		
 		
-		public int .getAge() {
+		public int getAge() {
 			return this.age 
 		}
 
-		public int .getName() {
+		public int getName() {
 			return this.name 
 		}
