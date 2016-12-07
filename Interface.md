@@ -1,1 +1,1 @@
-l’interface c’est ensemble des éléments (méthode, attribut et constructeur) qui caractérise une classe et qui constituent les contraintes de celle ci.
+l’interface c’est ensemble des éléments ([méthode](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/M%C3%A9thodes), [attribut](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Attributs) et constructeur) qui caractérise une [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) et qui constituent les contraintes de celle ci.
