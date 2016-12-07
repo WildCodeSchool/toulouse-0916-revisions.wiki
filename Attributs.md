@@ -1,4 +1,4 @@
-un attribut est une variable attribuée à une classe ou un objet.
+un attribut est une [variable](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Variable) attribuée à une [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) ou un [objet](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Objet).
 exemple:
 
 		( dans la classe Animal )
