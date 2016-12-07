@@ -1,1 +1,1 @@
-C’est une classe qu’on ne peut pas instancier, on ne peut que s’en servir pour l’héritage.
+C’est une [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) qu’on ne peut pas instancier, on ne peut que s’en servir pour l’[héritage](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/H%C3%A9ritage).
