@@ -1,0 +1,1 @@
+C’est l’ensemble des éléments qui définissent une [méthode](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/M%C3%A9thodes), [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe), etc.

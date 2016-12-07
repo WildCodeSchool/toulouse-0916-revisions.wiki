@@ -1,1 +1,0 @@
-C’est l’ensemble des éléments qui définissent une méthode, classe, etc.
