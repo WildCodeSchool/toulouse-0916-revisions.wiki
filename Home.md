@@ -1,1 +1,1 @@
-Welcome to the toulouse-0916-revisions wiki!
+Bienvenue sur le Wiki de révision de la Wild Code School ! Sur votre droite, tous nos onglets de révisions classés par ordre alphabétique. Dans chaque pages vous avez les mots clés liés a leur propres pages.
