@@ -1,4 +1,4 @@
-Les type sont définit en deux catégories, les primitifs et les enveloppeurs. On va passer le coté technique, un type définit de quel genre de variable il s’agit, d’un 	entier ? d’un mot ? etc
+Les type sont définit en deux catégories, les primitifs et les enveloppeurs. On va passer le coté technique, un type définit de quel genre de [variable](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Variable) il s’agit, d’un 	entier ? d’un mot ? etc
 	
 	Les primitifs:		les enveloppeurs:
 		-char			-Character
