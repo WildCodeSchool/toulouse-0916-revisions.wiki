@@ -1,1 +1,1 @@
-Sert à définir une méthode de classe. pour être plus claire, une méthode est static lorsqu'elle agit dur la classe et en fait partis.
+Sert à définir une [méthode](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/M%C3%A9thodes) de [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe). pour être plus claire, une [méthode](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/M%C3%A9thodes) est static lorsqu'elle agit dur la [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) et en fait partis.
