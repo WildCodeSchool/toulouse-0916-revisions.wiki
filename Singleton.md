@@ -3,6 +3,7 @@ Le singleton est un [design pattern](https://github.com/WildCodeSchool/toulouse-
 Il est par exemple utile pour transmettre des informations ( modifier des [variables](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Variable) par exemple ) d'une activité à une autre.
 
 class StoreSingleton {
+
     private static StoreSingleton INSTANCE;
 
     private Boolean countIndice1;
@@ -22,7 +23,7 @@ class StoreSingleton {
         if (INSTANCE == null) {
             INSTANCE = new StoreSingleton();            Ce code nous sert à créer une seule fois l'[objet](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Objet) afin 
         }                                               qu'il n'existe qu'en un seule exemplaire.
-        return INSTANCE;
+        return INSTANCE;                                À ne surtout pas oublier.
     }
 
     public Boolean getCountIndice1() {
