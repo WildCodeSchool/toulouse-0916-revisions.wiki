@@ -1,4 +1,4 @@
-	une classe est un moule pour définir des [objets](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Objet).
+	une classe est la définition d'un moule pour instancier des [objets](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Objet) en mémoire.
 
 	exemple:
 
