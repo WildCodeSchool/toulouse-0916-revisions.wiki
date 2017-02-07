@@ -1,1 +1,2 @@
-Les fragments permettent de scinder vos activités en composants encapsulés et réutilisables qui possèdent leur propre cycle de vie et leur propre interface graphique. Cela permet de mettre en place des I.H.M. ( interaction homme machine ) évoluées qui s'adaptent aux différents écrans et à leur orientation.
+Le fragment est une portion de UI que l'on peut instancier dans une Activity tout en étant réutilisable dans une autre Activity. La durée de vie du fragment est liée à celle de l'Activity qui l'héberge.
+Cela permet de mettre en place des I.H.M. ( interaction homme machine ) évoluées et modulaires, qui s'adaptent aux différents écrans et à leur orientation.
