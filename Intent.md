@@ -1,4 +1,5 @@
-On se sert d’un intent lorsqu’on veut communiquer entre activité, il doit contenir quelques informations essentielles:
+Un intent est une méthode de communication entre 2 composants dans le système Android, par exemple
+entre 2 activities. Il comprend:
 	
 	-Composant
 	-Action
