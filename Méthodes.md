@@ -1,2 +1,2 @@
 une méthode c’est une fonction définie par la [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) et qui est éxecutée sur son instance ou [objet](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Objet). Exemple : une méthode "doWalk()" sur la classe "Chien".
-une méthode s’écrit avec son nom ainsi que ses paramètres classé dans l’ordre.
+Une méthode est caractérisée par un nom, une liste de paramètres et un type de retour.
