@@ -1,2 +1,2 @@
 l’interface c’est un ensemble de ([méthodes](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/M%C3%A9thodes) que doit implémenter une [classe](https://github.com/WildCodeSchool/toulouse-0916-revisions/wiki/Classe) et qui constituent les contraintes de celle ci.
-Une interface est caractérise souvent un contrat entre 2 classes.
+Une interface caractérise souvent un contrat entre 2 classes.
